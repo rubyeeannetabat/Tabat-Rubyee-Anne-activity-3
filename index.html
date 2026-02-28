@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="quiz-container">
+        <div class="tabs-nav">
+            <button class="tab-btn active" id="btn-preview">Preview Quiz</button>
+            <button class="tab-btn" id="btn-settings">Quiz Settings</button>
+        </div>
+
+        <div id="preview-tab" class="tab-content">
+            <div id="home-screen" class="screen">
+                <h1>Programming Quiz</h1>
+                <p>Test your knowledge on core topics.</p>
+                <button id="start-btn" class="main-btn">Start Quiz</button>
+            </div>
+
+            <div id="quiz-screen" class="screen hidden">
+                <div class="timer-banner">Time Left: <span id="timer-display">00:00</span></div>
+                <div class="progress-bar-container"><div id="progress-fill"></div></div>
+                <p id="q-counter"></p>
+                <h2 id="question-text"></h2>
+                <div id="choices-container"></div>
+                <div class="quiz-footer">
+                    <button id="prev-btn" class="nav-btn">Previous</button>
+                    <button id="next-btn" class="nav-btn">Next</button>
+                </div>
+            </div>
+
+            <div id="result-screen" class="screen hidden">
+                <h1>Quiz Results</h1>
+                <div class="score-card">
+                    <div class="stat"><span>Score</span><h2 id="user-score">0</h2></div>
+                    <div class="stat"><span>High Score</span><h2 id="high-score">0</h2></div>
+                </div>
+                <div id="review-list"></div>
+                <button id="restart-btn" class="main-btn">Try Again</button>
+            </div>
+        </div>
+
+        <div id="settings-tab" class="tab-content hidden">
+            <h2>Quiz Settings</h2>
+            <div class="setting-group">
+                <label>Set Timer (Minutes):</label>
+                <input type="number" id="timer-input" value="5" min="1">
+            </div>
+            <hr>
+            <h3>Manage Questions</h3>
+            <div class="admin-form">
+                <input type="text" id="admin-q" placeholder="Question Text">
+                <input type="text" id="admin-a" placeholder="Choice A">
+                <input type="text" id="admin-b" placeholder="Choice B">
+                <input type="text" id="admin-c" placeholder="Choice C">
+                <input type="text" id="admin-d" placeholder="Choice D">
+                <input type="text" id="admin-ans" placeholder="Correct Answer (A, B, C, or D)">
+                <button id="save-q-btn" class="main-btn">Add Question</button>
+            </div>
+            <ul id="admin-questions-list"></ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
